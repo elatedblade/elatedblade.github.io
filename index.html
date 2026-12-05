@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>parth sharma: python, backend and ml</title>
+  <meta name="description" content="Parth Sharma, Python developer. Backend systems with FastAPI and Django, and applied machine learning with PyTorch.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0c0d0e">
+  <link rel="canonical" href="https://elatedblade.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://elatedblade.github.io/">
+  <meta property="og:title" content="parth sharma: python, backend and ml">
+  <meta property="og:description" content="Python backends and practical machine learning. Projects, research, and a terminal you can actually type in.">
+  <meta property="og:image" content="https://elatedblade.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Terminal window reading whoami: parth sharma, python backends and practical machine learning">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@elatedblade">
+  <link rel="preload" href="assets/fonts/geist-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Set theme before first paint so there is no flash.
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <script src="js/main.js" defer></script>
+  <script src="js/aoc.js" defer></script>
+  <script src="js/shell.js" defer></script>
+  <script src="js/ascii.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">skip to content</a>
+
+  <header class="bar">
+    <div class="wrap bar-in">
+      <a class="host" href="#top" aria-label="parth sharma, back to top"><span class="u">parth</span><span class="f">@</span>portfolio<span class="f">:~</span></a>
+      <nav class="nav" aria-label="sections">
+        <a href="#projects">projects</a>
+        <a href="#aoc">aoc</a>
+        <a href="#contact">contact</a>
+        <button class="tbtn" id="theme-btn" type="button" aria-label="toggle colour theme"><span data-theme-label>dark</span></button>
+        <button class="shell-btn" id="shell-btn" type="button" aria-haspopup="dialog">&gt;_ shell <kbd>/</kbd></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top" aria-label="introduction">
+      <pre class="ascii" aria-hidden="true">
+
+                                   **##########**++
+                                ++*##################*+
+                            ++***#######################*
+                        =++*+++*###%######################+
+                    ++*****####***################****#######
+                     ***##########*****###########+**+*######*
+                     +#***###########*************+++*****#*###*+
+                     +***############################*******#**#*#
+                    +****########%*###########################**
+                    *+#+*###################%########%#########**
+                      **#####%##+###############%%####%#########**
+                     +*#######+::#*########*:=*#################**
+**+++++++*********+  +##%##*+:..:=#########-..-+#+***#%#######%##**
+++++++++************  ###%=:.....:-***####-.....:.:-+*########%#*#*
++++++++*************    *%-...+%......::-=...:*:....=**######%%#**
++++++***************    *=:...-+.............-%:....+*####%%%###+
+++++****************    +*::::::....:.........:::..:####*+:*%%###**
++*******************     *:::::::..........::::::::=+=--=:.:%#******#
+********************     *-::::::...::::...:::::::::...--..=%********#
+********************      *+-::::....:::...:::::::::.....:+##*******#*
+********************        ++=:............:::::::=*#*#*###*******##
+********************            +===--:::::--==+*##########********##
+********************              ***#:---=***###########*********##*
+*****************#*#           **++==++++++====++*######**********#%
+*****************#*#         *+==+============+===+#####**********##
+*#****#**********#*#      **+====*===========++===++#****+*+++++++#
+##*###***********###     ##*=++=+#===========*====++*##***********#
+##*###************  +#-**+-:-==**+=========++**===+*+##***********#
+##**#              +=---===-=+*##+++++++++++*+-----=##***********#
+##*%##****#%###########**#*#%%######****=+=*==-----*##******************
+######++++#**#########**#*#*#**######+++=----=--=+*+====================
+######*+++*****######**#*####*#*#####+++++++++++============+++=====++++
+**++**++++++++*#*++++++*****####***+++++++++++++++++++++++++++++++++++++
+*****#********##********************************************************</pre>
+      <div class="who">
+        <p class="cmd boot"><span class="f">~</span> whoami</p>
+        <h1 class="name boot">parth sharma</h1>
+        <p class="lede boot">I build Python backends and practical machine learning. CS graduate, 2025, open to backend and AI engineering roles.</p>
+        <p class="now boot"><span class="a">&#9656;</span> currently shipping <a href="https://hammerthefounder.in/" target="_blank" rel="noopener">hammer-the-founder</a> and learning MLOps</p>
+        <div class="cta boot">
+          <a class="btn btn-main" href="mailto:parthsharma.work2002@gmail.com">mail me</a>
+          <a class="btn" href="assets/Parth_Sharma_Resume.pdf" download="Parth_Sharma_Resume.pdf" type="application/pdf">resume &#8595;</a>
+          <a class="btn" href="https://github.com/elatedblade" target="_blank" rel="noopener">github</a>
+        </div>
+        <p class="hint boot"><span class="hint-key">press <kbd>/</kbd> to open a shell.</span><span class="hint-touch">tap <code>&gt;_ shell</code> to open a shell.</span> try <code>help</code>.</p>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="sec wrap" id="projects" aria-labelledby="h-projects">
+      <h2 class="cmd" id="h-projects"><span class="p">$</span> <span class="typed">ls ~/projects</span></h2>
+      <div class="out">
+
+        <details class="proj" open>
+          <summary>
+            <span class="chev" aria-hidden="true">&#8250;</span>
+            <span class="dir">hammer-the-founder/</span>
+            <span class="tag tag-a">live</span>
+            <span class="meta">django, next.js, postgres</span>
+          </summary>
+          <div class="body">
+            <p>A platform for running managed job-search campaigns. Operators run applications and founder outreach for a candidate, and the candidate follows progress on their own dashboard.</p>
+            <ul class="notes">
+              <li>Modular monolith in Django REST Framework, split into candidate, campaign, application, outreach and billing domains.</li>
+              <li>PostgreSQL is the system of record. State changes and operator actions are written to an audit trail.</li>
+              <li>Celery and Redis run the slow work: resume processing, notifications and AI jobs.</li>
+              <li>PydanticAI agents (through OmniRoute) draft and match, but only propose. Application code validates every result and makes the decision.</li>
+              <li>Two Next.js + TypeScript frontends: a candidate dashboard and an internal operations console. Resumes and documents are stored in S3.</li>
+            </ul>
+            <p class="stack"><span class="f">stack</span> django, drf, next.js, typescript, postgresql, celery, redis, aws s3, pydanticai</p>
+            <p class="links"><a href="https://hammerthefounder.in/" target="_blank" rel="noopener">hammerthefounder.in &#8599;</a><a href="https://github.com/elatedblade/HammerTheFounder" target="_blank" rel="noopener">source &#8599;</a></p>
+          </div>
+        </details>
+
+        <details class="proj">
+          <summary>
+            <span class="chev" aria-hidden="true">&#8250;</span>
+            <span class="dir">fastapi-blog/</span>
+            <span class="tag">solo</span>
+            <span class="meta">fastapi, sqlalchemy</span>
+          </summary>
+          <div class="body">
+            <p>A blog backend that serves both JSON APIs and server-rendered pages. Designed and built on my own.</p>
+            <ul class="notes">
+              <li>Routers split by resource, SQLAlchemy models and Pydantic schemas for request and response validation.</li>
+              <li>JWT authentication with hashed passwords, plus full CRUD for posts and users.</li>
+              <li>Profile picture uploads, and emails sent as background tasks.</li>
+            </ul>
+            <p class="stack"><span class="f">stack</span> python, fastapi, sqlalchemy, pydantic, jwt, jinja templates</p>
+            <p class="links"><a href="https://github.com/elatedblade/FastAPI-Blog" target="_blank" rel="noopener">source &#8599;</a></p>
+          </div>
+        </details>
+
+        <details class="proj">
+          <summary>
+            <span class="chev" aria-hidden="true">&#8250;</span>
+            <span class="dir">kidney-stone-detection/</span>
+            <span class="tag tag-a">research</span>
+            <span class="meta">fastai, xresnet50</span>
+          </summary>
+          <div class="body">
+            <p>Classifying coronal CT scans as kidney stone or normal with a convolutional network. <strong>97% accuracy</strong> on 346 held-out test scans. I led a team of five, and the paper was accepted by JETNR (not yet published).</p>
+            <ul class="notes">
+              <li>XResNet50 with a fastai head, trained with the one-cycle policy (10 epochs, max LR 1e-2) on 1,163 images, validated on 290.</li>
+              <li>Images resized to 512, then random resized crops to 224 with rotation and zoom, all on the GPU.</li>
+              <li>Evaluated once on a separate test folder: precision and recall 0.97 overall, so about 6 of 165 stones missed and 4 of 181 false alarms.</li>
+              <li>The README lists where the notebook and the paper differ (epochs, batch size, pretraining) so the results can be reproduced.</li>
+            </ul>
+            <p class="stack"><span class="f">stack</span> python, fastai, pytorch, xresnet50, medical imaging</p>
+            <p class="links"><a href="https://github.com/elatedblade/kidney-stone-detection" target="_blank" rel="noopener">source &#8599;</a><a href="#research">paper note &#8595;</a></p>
+          </div>
+        </details>
+
+        <details class="proj">
+          <summary>
+            <span class="chev" aria-hidden="true">&#8250;</span>
+            <span class="dir">adversarial-threat-detection/</span>
+            <span class="tag">experiment</span>
+            <span class="meta">pytorch, fgsm</span>
+          </summary>
+          <div class="body">
+            <p>A group project on how easily an image classifier is fooled, and whether an autoencoder can catch the forged inputs. Short answer: not reliably, yet.</p>
+            <ul class="notes">
+              <li>CNN on CIFAR-10 at about 70% test accuracy, attacked with FGSM perturbations.</li>
+              <li>Detection by autoencoder reconstruction error. Perturbations at epsilon 0.01 passed through undetected.</li>
+              <li>Next steps: adversarial training, better thresholds, and sanitising inputs before classification.</li>
+            </ul>
+            <p class="stack"><span class="f">stack</span> python, pytorch, cnn, autoencoders, cifar-10</p>
+            <p class="links"><a href="https://github.com/elatedblade/Adversarial-Threat-Detection" target="_blank" rel="noopener">source &#8599;</a></p>
+          </div>
+        </details>
+
+        <details class="proj">
+          <summary>
+            <span class="chev" aria-hidden="true">&#8250;</span>
+            <span class="dir">aerial-drawing/</span>
+            <span class="tag">cv</span>
+            <span class="meta">opencv, mediapipe</span>
+          </summary>
+          <div class="body">
+            <p>Draw in the air with your index finger. A hand-tracking module reads MediaPipe landmarks from the webcam, and the painter turns gestures into strokes on the live frame.</p>
+            <ul class="notes">
+              <li>Choose colours, change brush size and erase, all from hand gestures.</li>
+              <li>Tracking is a separate reusable module from the drawing app.</li>
+            </ul>
+            <p class="stack"><span class="f">stack</span> python, opencv, mediapipe</p>
+            <p class="links"><a href="https://github.com/elatedblade/Aerial-Drawing" target="_blank" rel="noopener">source &#8599;</a></p>
+          </div>
+        </details>
+
+        <details class="proj">
+          <summary>
+            <span class="chev" aria-hidden="true">&#8250;</span>
+            <span class="dir">neural-style-transfer/</span>
+            <span class="tag">experiment</span>
+            <span class="meta">pytorch, vgg19</span>
+          </summary>
+          <div class="body">
+            <p>Repaints a photo in the style of an artwork, following Gatys et al. A frozen, pretrained VGG-19 extracts features, and L-BFGS optimises the pixels of the output image directly.</p>
+            <div class="nst">
+              <figure><img src="assets/nst/style.jpg" width="640" height="640" loading="lazy" decoding="async" alt="Style image: a tile mosaic of a fruit on a branch"><figcaption>style</figcaption></figure>
+              <span class="nst-op" aria-hidden="true">&#8594;</span>
+              <figure><img src="assets/nst/generated.jpg" width="512" height="512" loading="lazy" decoding="async" alt="Output: a portrait photo repainted as a tile mosaic"><figcaption>output, from a portrait photo</figcaption></figure>
+            </div>
+            <ul class="notes">
+              <li>Content loss on conv_4 feature maps. Style loss on Gram matrices from conv_1 to conv_5.</li>
+              <li>Test runs at 256px for 300 steps and 512px for 600 steps, plus a weight sweep (content 1e5, style 1e6 by default).</li>
+              <li>Runs on Apple Silicon through PyTorch's MPS backend, falling back to the CPU elsewhere.</li>
+            </ul>
+            <p class="stack"><span class="f">stack</span> python, pytorch, torchvision, vgg19, l-bfgs, mps</p>
+            <p class="links"><a href="https://github.com/elatedblade/Artistic-Neural-Transfer" target="_blank" rel="noopener">source &#8599;</a></p>
+          </div>
+        </details>
+
+        <details class="proj">
+          <summary>
+            <span class="chev" aria-hidden="true">&#8250;</span>
+            <span class="dir">digital-attendance/</span>
+            <span class="tag">cv</span>
+            <span class="meta">face_recognition, firebase</span>
+          </summary>
+          <div class="body">
+            <p>Attendance taken by face. The app detects faces with HOG, matches them against known encodings, and logs entry and exit times to Firebase.</p>
+            <p class="stack"><span class="f">stack</span> python, opencv, face_recognition, firebase</p>
+          </div>
+        </details>
+
+        <div class="sandbox">
+          <p class="f">~/sandbox, smaller experiments:</p>
+          <dl>
+            <dt>blunt</dt><dd>a dating app in django</dd>
+            <dt>fastmcp-calculator</dt><dd>calculator functions exposed to LLMs as MCP tools</dd>
+            <dt>openclaw-lightsail</dt><dd>a self-hosted AI agent on AWS Lightsail, driven from Telegram</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH -->
+    <section class="sec wrap" id="research" aria-labelledby="h-research">
+      <h2 class="cmd" id="h-research"><span class="p">$</span> <span class="typed">cat research.md</span></h2>
+      <div class="out">
+        <article class="note">
+          <h3>Performance Analysis of Kidney Stone Detection in CT Scans using Deep Learning</h3>
+          <p class="dim">Parth Sharma, Sanjana Singh, Harshit Verma, Pallav Sonowal, Musadiq Khan</p>
+          <p>Accepted by <strong>JETNR</strong>, not yet published. Supervised by Er. Pooja.</p>
+          <p>Led a team of five through the experiments and the paper.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ADVENT OF CODE -->
+    <section class="sec wrap" id="aoc" aria-labelledby="h-aoc">
+      <h2 class="cmd" id="h-aoc"><span class="p">$</span> <span class="typed">ps aux | grep advent</span></h2>
+      <div class="out">
+        <div class="ps" role="table" aria-label="advent of code processes">
+          <div class="ps-row ps-head" role="row"><span role="columnheader">user</span><span role="columnheader">pid</span><span role="columnheader">stat</span><span role="columnheader">command</span></div>
+          <div id="ps-rows"></div>
+        </div>
+        <div class="aoc-tabs" role="tablist" aria-label="year" id="aoc-tabs"></div>
+        <ol class="days" id="aoc-days" aria-label="puzzle days"></ol>
+        <p class="aoc-legend f"><span class="lg lg-s"></span> solved <span class="lg lg-o"></span> open <span class="lg lg-l"></span> locked. Click a solved day to read the code.</p>
+        <div class="viewer" id="aoc-viewer" hidden>
+          <div class="viewer-bar">
+            <span id="aoc-file" class="f"></span>
+            <span class="viewer-actions">
+              <span class="viewer-files" id="aoc-files"></span>
+              <button type="button" class="viewer-x" id="aoc-close" aria-label="close solution">close <kbd>esc</kbd></button>
+            </span>
+          </div>
+          <pre class="code" id="aoc-code" tabindex="0"></pre>
+        </div>
+        <noscript><p>Solutions are on <a href="https://github.com/elatedblade/AdventOfCode">github.com/elatedblade/AdventOfCode</a>.</p></noscript>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="sec wrap" id="stack" aria-labelledby="h-stack">
+      <h2 class="cmd" id="h-stack"><span class="p">$</span> <span class="typed">ls ~/stack/*</span></h2>
+      <div class="out stack-ls">
+        <div class="sg">
+          <h3 class="sg-h">languages:</h3>
+          <ul class="chips">
+            <li class="chip c1">python</li>
+            <li class="chip c2">c++</li>
+            <li class="chip c3">javascript</li>
+            <li class="chip c5">html</li>
+            <li class="chip c4">css</li>
+            <li class="chip c6 soft">java</li>
+            <li class="chip c2 soft">typescript</li>
+            <li class="chip c1 soft">sql</li>
+          </ul>
+        </div>
+        <div class="sg">
+          <h3 class="sg-h">backend:</h3>
+          <ul class="chips">
+            <li class="chip c5">fastapi</li>
+            <li class="chip c3">django</li>
+            <li class="chip c6">django rest framework</li>
+            <li class="chip c4">sqlalchemy</li>
+            <li class="chip c1">pydantic</li>
+            <li class="chip c2">jwt</li>
+            <li class="chip c3">asyncio</li>
+            <li class="chip c5">celery</li>
+            <li class="chip c4">redis</li>
+          </ul>
+        </div>
+        <div class="sg">
+          <h3 class="sg-h">databases:</h3>
+          <ul class="chips">
+            <li class="chip c6">postgresql</li>
+            <li class="chip c2">mysql</li>
+            <li class="chip c1">sqlite</li>
+            <li class="chip c5">firebase</li>
+          </ul>
+        </div>
+        <div class="sg">
+          <h3 class="sg-h">ml:</h3>
+          <ul class="chips">
+            <li class="chip c3">pytorch</li>
+            <li class="chip c6">fastai</li>
+            <li class="chip c4">cnns</li>
+            <li class="chip c1">opencv</li>
+            <li class="chip c2">mediapipe</li>
+            <li class="chip c3">face_recognition</li>
+            <li class="chip c5">adversarial ml</li>
+            <li class="chip c4">style transfer</li>
+          </ul>
+        </div>
+        <div class="sg">
+          <h3 class="sg-h">frontend:</h3>
+          <ul class="chips">
+            <li class="chip c6 soft">next.js</li>
+            <li class="chip c2 soft">react</li>
+            <li class="chip c1 soft">tailwind css</li>
+          </ul>
+        </div>
+        <div class="sg">
+          <h3 class="sg-h">tools:</h3>
+          <ul class="chips">
+            <li class="chip c5">git</li>
+            <li class="chip c3">linux</li>
+            <li class="chip c6">macos</li>
+            <li class="chip c4">zsh</li>
+            <li class="chip c1">ollama</li>
+          </ul>
+        </div>
+        <div class="sg">
+          <h3 class="sg-h">learning:</h3>
+          <ul class="chips">
+            <li class="chip c2 soft">docker</li>
+            <li class="chip c3 soft">mlops</li>
+            <li class="chip c5 soft">llm apps</li>
+            <li class="chip c4 soft">aws</li>
+          </ul>
+        </div>
+        <p class="sg-note f"><span class="chip-key"></span> dashed: familiar, or still learning</p>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="sec wrap" id="log" aria-labelledby="h-log">
+      <h2 class="cmd" id="h-log"><span class="p">$</span> <span class="typed">git log --graph ~/parth</span></h2>
+      <div class="out">
+        <ol class="graph">
+          <li class="head"><span class="when">now</span><p><span class="ref">(HEAD -&gt; main)</span> solving Advent of Code 2026, learning Docker and MLOps fundamentals</p></li>
+          <li><span class="when">2026</span><p><b>ship</b> hammer-the-founder, a full-stack Django and Next.js platform, live</p></li>
+          <li><span class="when">2026</span><p><b>build</b> fastapi-blog, a solo backend project</p></li>
+          <li><span class="when">2025</span><p><b>graduate</b> B.E. Computer Science, Chandigarh University, CGPA 7.2</p></li>
+          <li><span class="when"></span><p><b>research</b> kidney stone paper accepted by JETNR, led a team of five</p></li>
+          <li><span class="when"></span><p><b>rank</b> 7th in the CSE department, 2021 to 2025 batch, on AMCAT</p></li>
+          <li><span class="when"></span><p><b>elected</b> TPP-CR, the class rep for training and placement</p></li>
+          <li><span class="when"></span><p><b>practice</b> 200+ problems solved across LeetCode and HackerRank</p></li>
+          <li><span class="when">2021</span><p><b>init</b> started B.E. at Chandigarh University. Class XII (CBSE) 89.6%</p></li>
+        </ol>
+        <p class="certs-h f">certifications</p>
+        <ul class="certs">
+          <li><b>Meta</b> Programming in Python</li>
+          <li><b>Stanford</b> Algorithms Specialization</li>
+          <li><b>IBM</b> Deep Learning and Reinforcement Learning</li>
+          <li><b>IBM</b> Computer Vision and Image Processing</li>
+          <li><b>NPTEL</b> Probability and Statistics</li>
+          <li><b>NPTEL</b> Discrete Mathematics</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="sec wrap" id="contact" aria-labelledby="h-contact">
+      <h2 class="cmd" id="h-contact"><span class="p">$</span> <span class="typed">mail parth</span></h2>
+      <div class="out contact">
+        <p class="big"><a href="mailto:parthsharma.work2002@gmail.com">parthsharma.work2002@gmail.com</a> <button class="copy" type="button" data-copy="parthsharma.work2002@gmail.com">copy</button></p>
+        <p class="dim">For backend, Python or ML roles, email is the fastest way to reach me.</p>
+        <p class="links"><a href="https://github.com/elatedblade" target="_blank" rel="noopener">github &#8599;</a><a href="https://www.linkedin.com/in/parth-sharma-work2002/" target="_blank" rel="noopener">linkedin &#8599;</a><a href="https://x.com/elatedblade" target="_blank" rel="noopener">x &#8599;</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <span class="f">saharanpur, india</span>
+    <a href="#top">top &#8593;</a>
+  </footer>
+
+  <!-- SHELL -->
+  <div class="shell" id="shell" role="dialog" aria-modal="true" aria-label="interactive shell" hidden>
+    <div class="shell-win">
+      <div class="shell-bar"><span>parth@portfolio: ~</span><button type="button" class="shell-x" id="shell-x" aria-label="close shell">esc</button></div>
+      <div class="shell-out" id="shell-out" aria-live="polite"></div>
+      <form class="shell-in" id="shell-form" autocomplete="off">
+        <label for="shell-input" class="prompt"><span class="u">parth</span><span class="f">@portfolio:~$</span></label>
+        <input id="shell-input" type="text" spellcheck="false" autocapitalize="off" autocorrect="off" aria-describedby="shell-help">
+      </form>
+      <p id="shell-help" class="shell-help f">type <code>help</code>. tab completes, arrow keys walk history.</p>
+    </div>
+  </div>
+</body>
+</html>

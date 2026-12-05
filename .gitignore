@@ -1,0 +1,5 @@
+node_modules/
+tools/shots/
+.DS_Store
+# master copy lives here; the site serves assets/Parth_Sharma_Resume.pdf
+Master_Resume.pdf

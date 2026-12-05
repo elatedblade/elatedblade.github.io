@@ -1,0 +1,13 @@
+{
+  "name": "parth-portfolio",
+  "private": true,
+  "description": "Terminal-themed portfolio. Static site: index.html, css/, js/. Node is only used for QA tooling.",
+  "scripts": {
+    "serve": "python3 -m http.server 4173",
+    "qa": "node tools/qa.js",
+    "ascii": "node tools/ascii.js"
+  },
+  "devDependencies": {
+    "playwright": "1.65.2"
+  }
+}
