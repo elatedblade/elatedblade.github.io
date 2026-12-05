@@ -137,6 +137,14 @@ npm run ascii -- path/to/photo.png   # new portrait, writes tools/ascii-*.txt
 
 Before shipping: `npm run qa` prints no errors, and the page has no em or en dashes (`grep -c '—\|–' index.html js/*.js` returns 0). Also check both themes and the 390px width.
 
+## Deployment
+
+- Repo: https://github.com/elatedblade/elatedblade.github.io (public). Every commit is authored by Parth only, with no co-author trailer.
+- Hosting: GitHub Pages from `main` at the root, live at https://elatedblade.github.io. Every push to `main` redeploys in under a minute.
+- `.nojekyll` makes Pages serve files as they are.
+- Social preview: `assets/og.png` (1200x630) and favicons (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`). Regenerate with `node tools/og.js` after the name, tagline or avatar changes. The OG tags use absolute `https://elatedblade.github.io/` URLs, so update them if a custom domain is added.
+- Run QA against production with `URL=https://elatedblade.github.io/ npm run qa`.
+
 ## Changelog
 
 - 2026-12-05: first version.
@@ -144,3 +152,4 @@ Before shipping: `npm run qa` prints no errors, and the page has no em or en das
 - 2026-12-06: Linked Parth's own kidney stone repo and added its real test metrics. Style transfer linked, with images. Hero CTAs are now mail me, resume (download), github. The shell `resume` command downloads the PDF.
 - 2026-12-06: The ASCII portrait now reacts to the pointer (canvas particles, as in the reference). Skills changed from `.stack.toml` to grouped coloured chips (`ls ~/stack/*`), with dashed chips for familiar or learning.
 - 2026-12-06: The AoC viewer now closes with a close button, Esc (unless the shell is open), or a second click on the open day. Focus goes back to that day. Leading blank lines in solutions are trimmed.
+- 2026-12-06: Deployed to GitHub Pages. Added the favicon set, the OG/Twitter preview image and meta tags, a README and `tools/og.js`.
