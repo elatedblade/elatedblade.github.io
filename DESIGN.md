@@ -95,6 +95,7 @@ It has tab completion and ↑/↓ history. Unknown commands print `command not f
 - Never invent features or metrics. The JETNR paper is "accepted", not "published".
 - Docker and MLOps are only listed under `learning`.
 - The adversarial project is presented as an experiment with its actual results.
+- The AI agent is tagged `learning` and called a toy. Its path check is described as a guardrail, never as a sandbox.
 - Contact shown on the page is email only. The downloadable resume does include the phone number (Parth's choice).
 - Don't host third-party copyrighted images, such as NST content photos.
 
@@ -153,3 +154,4 @@ Before shipping: `npm run qa` prints no errors, and the page has no em or en das
 - 2026-12-06: The ASCII portrait now reacts to the pointer (canvas particles, as in the reference). Skills changed from `.stack.toml` to grouped coloured chips (`ls ~/stack/*`), with dashed chips for familiar or learning.
 - 2026-12-06: The AoC viewer now closes with a close button, Esc (unless the shell is open), or a second click on the open day. Focus goes back to that day. Leading blank lines in solutions are trimmed.
 - 2026-12-06: Deployed to GitHub Pages. Added the favicon set, the OG/Twitter preview image and meta tags, a README and `tools/og.js`.
+- 2026-12-25: Added `ai-agent-cli` to the projects, fourth in the list. The order of `PROJECTS` in `js/shell.js` must match the order of the cards in `index.html`.

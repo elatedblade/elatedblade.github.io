@@ -13,6 +13,7 @@
     ['hammer-the-founder', 'live', 'managed job-search platform, django + next.js'],
     ['fastapi-blog', 'solo', 'fastapi backend with jwt auth and async email'],
     ['kidney-stone-detection', 'research', 'ct scan classifier, 97% test accuracy, paper accepted by JETNR'],
+    ['ai-agent-cli', 'learning', 'toy coding agent with a hand-written tool-calling loop'],
     ['adversarial-threat-detection', 'experiment', 'fgsm attacks vs an autoencoder detector'],
     ['aerial-drawing', 'cv', 'draw in the air with hand tracking'],
     ['neural-style-transfer', 'experiment', 'vgg19 style transfer on apple silicon'],

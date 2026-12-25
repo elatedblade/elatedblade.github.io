@@ -172,6 +172,26 @@
         <details class="proj">
           <summary>
             <span class="chev" aria-hidden="true">&#8250;</span>
+            <span class="dir">ai-agent-cli/</span>
+            <span class="tag">learning</span>
+            <span class="meta">python, llm tool calling</span>
+          </summary>
+          <div class="body">
+            <p>A toy version of Claude Code, built to learn how coding agents work. Give it a task in the terminal, and the model lists, reads, writes and runs Python files in a small calculator project until it has an answer.</p>
+            <ul class="notes">
+              <li>The agent loop is written by hand, with no agent framework: call the model, run the tools it asks for, send the results back, and stop after 20 rounds.</li>
+              <li>Four tools, each described to the model with a JSON schema. Tool errors go back to the model as text instead of crashing the loop.</li>
+              <li>The working directory is set in code, not by the model, and paths outside it are refused. File reads stop at 10,000 characters and scripts at 30 seconds.</li>
+              <li>The path check is a guardrail, not a sandbox: a script the agent writes and runs can still reach the rest of the machine.</li>
+            </ul>
+            <p class="stack"><span class="f">stack</span> python, openai sdk, openrouter, function calling, argparse, uv</p>
+            <p class="links"><a href="https://github.com/elatedblade/Ai-Agent-Cli-Tool" target="_blank" rel="noopener">source &#8599;</a></p>
+          </div>
+        </details>
+
+        <details class="proj">
+          <summary>
+            <span class="chev" aria-hidden="true">&#8250;</span>
             <span class="dir">adversarial-threat-detection/</span>
             <span class="tag">experiment</span>
             <span class="meta">pytorch, fgsm</span>
